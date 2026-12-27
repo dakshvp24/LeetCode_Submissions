@@ -13,4 +13,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+## Array
+|  |
+| ------- |
+| [2215-find-the-difference-of-two-arrays](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/2215-find-the-difference-of-two-arrays) |
+## Hash Table
+|  |
+| ------- |
+| [2215-find-the-difference-of-two-arrays](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/2215-find-the-difference-of-two-arrays) |
 <!---LeetCode Topics End-->
