@@ -46,4 +46,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2352-equal-row-and-column-pairs](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/2352-equal-row-and-column-pairs) |
+## Binary Search
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/0374-guess-number-higher-or-lower) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/dakshvp24/LeetCode_Submissions/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
